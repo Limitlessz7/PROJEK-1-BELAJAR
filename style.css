@@ -1,0 +1,56 @@
+body {
+    font-family: 'Poppins';
+    min-height: 100vh; /* Agar body mengambil minimal tinggi viewport */
+    display: flex;
+    flex-direction: column; /* Agar footer tetap di bawah */
+    margin: 0;
+}
+
+.navbar-brand img {
+    border-radius: 90px;
+}
+
+.gambarkonten1 {
+    width: 100%;
+    max-width: 870px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+/* Card Image Style */
+.card-img-top {
+    transition: filter 0.3s ease-in-out;
+    filter: grayscale(100%);
+}
+
+.card:hover .card-img-top {
+    filter: grayscale(0%);
+}
+
+.container-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: flex-start;
+}
+
+.card {
+    margin-bottom: 1rem;
+    width: 18rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #343a40;
+    color: white;
+    padding: 20px;
+    margin-top: auto; /* Agar footer tetap di bawah */
+}
+
+/* Untuk menjaga jarak antar card */
+.d-flex {
+    gap: 1rem;
+}
